@@ -1,0 +1,15 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Generated files
+/bin/
+/coverage.out
+
+# OS metadata
+.DS_Store
+
+# Local archives and extracted copies
+/sofra-ai.zip
+/sofra-ai/

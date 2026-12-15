@@ -1,0 +1,436 @@
+[
+  {
+    "query": "grilled meatballs",
+    "item_ids": [
+      "itm_001"
+    ]
+  },
+  {
+    "query": "grilled kofta",
+    "item_ids": [
+      "itm_001"
+    ]
+  },
+  {
+    "query": "ayran",
+    "item_ids": [
+      "itm_002"
+    ]
+  },
+  {
+    "query": "yogurt drink",
+    "item_ids": [
+      "itm_002"
+    ]
+  },
+  {
+    "query": "yoghurt drink",
+    "item_ids": [
+      "itm_002"
+    ]
+  },
+  {
+    "query": "kunefe",
+    "item_ids": [
+      "itm_003"
+    ]
+  },
+  {
+    "query": "kunafa",
+    "item_ids": [
+      "itm_003"
+    ]
+  },
+  {
+    "query": "homemade lemonade",
+    "item_ids": [
+      "itm_004"
+    ]
+  },
+  {
+    "query": "margherita",
+    "item_ids": [
+      "itm_005",
+      "itm_035"
+    ]
+  },
+  {
+    "query": "diavola",
+    "item_ids": [
+      "itm_006"
+    ]
+  },
+  {
+    "query": "tiramisu",
+    "item_ids": [
+      "itm_007"
+    ]
+  },
+  {
+    "query": "energy drink 250 ml",
+    "item_ids": [
+      "itm_008"
+    ]
+  },
+  {
+    "query": "california roll",
+    "item_ids": [
+      "itm_009"
+    ]
+  },
+  {
+    "query": "salmon nigiri",
+    "item_ids": [
+      "itm_010"
+    ]
+  },
+  {
+    "query": "miso soup",
+    "item_ids": [
+      "itm_011"
+    ]
+  },
+  {
+    "query": "tropical energy drink",
+    "item_ids": [
+      "itm_012"
+    ]
+  },
+  {
+    "query": "cheeseburger",
+    "item_ids": [
+      "itm_013"
+    ]
+  },
+  {
+    "query": "cheese burger",
+    "item_ids": [
+      "itm_013"
+    ]
+  },
+  {
+    "query": "french fries",
+    "item_ids": [
+      "itm_014"
+    ]
+  },
+  {
+    "query": "fries",
+    "item_ids": [
+      "itm_014"
+    ]
+  },
+  {
+    "query": "chips",
+    "item_ids": [
+      "itm_014"
+    ],
+    "allow_clarify": true
+  },
+  {
+    "query": "fried potatoes",
+    "item_ids": [
+      "itm_014"
+    ]
+  },
+  {
+    "query": "milkshake",
+    "item_ids": [
+      "itm_015"
+    ]
+  },
+  {
+    "query": "milk shake",
+    "item_ids": [
+      "itm_015"
+    ]
+  },
+  {
+    "query": "energy drink XL",
+    "item_ids": [
+      "itm_016"
+    ]
+  },
+  {
+    "query": "falafel bowl",
+    "item_ids": [
+      "itm_017"
+    ]
+  },
+  {
+    "query": "avocado salad",
+    "item_ids": [
+      "itm_018"
+    ]
+  },
+  {
+    "query": "kombucha",
+    "item_ids": [
+      "itm_019"
+    ]
+  },
+  {
+    "query": "baklava",
+    "item_ids": [
+      "itm_020"
+    ]
+  },
+  {
+    "query": "rice pudding",
+    "item_ids": [
+      "itm_021"
+    ]
+  },
+  {
+    "query": "turkish coffee",
+    "item_ids": [
+      "itm_022"
+    ]
+  },
+  {
+    "query": "grilled sea bass",
+    "item_ids": [
+      "itm_023"
+    ]
+  },
+  {
+    "query": "grilled seabass",
+    "item_ids": [
+      "itm_023"
+    ]
+  },
+  {
+    "query": "fried calamari",
+    "item_ids": [
+      "itm_024"
+    ]
+  },
+  {
+    "query": "fried squid",
+    "item_ids": [
+      "itm_024"
+    ]
+  },
+  {
+    "query": "zero energy drink",
+    "item_ids": [
+      "itm_025"
+    ]
+  },
+  {
+    "query": "lamb tandir",
+    "item_ids": [
+      "itm_026"
+    ]
+  },
+  {
+    "query": "tandir lamb",
+    "item_ids": [
+      "itm_026"
+    ]
+  },
+  {
+    "query": "lentil soup",
+    "item_ids": [
+      "itm_027"
+    ]
+  },
+  {
+    "query": "turnip juice",
+    "item_ids": [
+      "itm_028"
+    ]
+  },
+  {
+    "query": "salgam",
+    "item_ids": [
+      "itm_028"
+    ]
+  },
+  {
+    "query": "pad thai",
+    "item_ids": [
+      "itm_029"
+    ]
+  },
+  {
+    "query": "spring roll",
+    "item_ids": [
+      "itm_030"
+    ]
+  },
+  {
+    "query": "spring rolls",
+    "item_ids": [
+      "itm_030"
+    ]
+  },
+  {
+    "query": "thai iced tea",
+    "item_ids": [
+      "itm_031"
+    ]
+  },
+  {
+    "query": "thai ice tea",
+    "item_ids": [
+      "itm_031"
+    ]
+  },
+  {
+    "query": "breakfast spread",
+    "item_ids": [
+      "itm_032"
+    ]
+  },
+  {
+    "query": "menemen",
+    "item_ids": [
+      "itm_033"
+    ]
+  },
+  {
+    "query": "samovar tea",
+    "item_ids": [
+      "itm_034"
+    ]
+  },
+  {
+    "query": "neapolitan margherita",
+    "item_ids": [
+      "itm_035"
+    ]
+  },
+  {
+    "query": "four cheese",
+    "item_ids": [
+      "itm_036"
+    ]
+  },
+  {
+    "query": "quattro formaggi",
+    "item_ids": [
+      "itm_036"
+    ]
+  },
+  {
+    "query": "panna cotta",
+    "item_ids": [
+      "itm_037"
+    ]
+  },
+  {
+    "query": "lemon soda",
+    "item_ids": [
+      "itm_038"
+    ]
+  },
+  {
+    "query": "Kofteci Ramiz",
+    "restaurant_ids": [
+      "rst_01"
+    ]
+  },
+  {
+    "query": "Ramiz Meatball Restaurant",
+    "restaurant_ids": [
+      "rst_01"
+    ]
+  },
+  {
+    "query": "Pizza Locale",
+    "restaurant_ids": [
+      "rst_02"
+    ]
+  },
+  {
+    "query": "Sushi Roll",
+    "restaurant_ids": [
+      "rst_03"
+    ]
+  },
+  {
+    "query": "Burger Stop",
+    "restaurant_ids": [
+      "rst_04"
+    ]
+  },
+  {
+    "query": "Yesil Kase",
+    "restaurant_ids": [
+      "rst_05"
+    ]
+  },
+  {
+    "query": "Green Bowl",
+    "restaurant_ids": [
+      "rst_05"
+    ]
+  },
+  {
+    "query": "Tatlici Sultan",
+    "restaurant_ids": [
+      "rst_06"
+    ]
+  },
+  {
+    "query": "Sultan Dessert Shop",
+    "restaurant_ids": [
+      "rst_06"
+    ]
+  },
+  {
+    "query": "Ege Balik",
+    "restaurant_ids": [
+      "rst_07"
+    ]
+  },
+  {
+    "query": "Aegean Fish",
+    "restaurant_ids": [
+      "rst_07"
+    ]
+  },
+  {
+    "query": "Tandir Evi",
+    "restaurant_ids": [
+      "rst_08"
+    ]
+  },
+  {
+    "query": "Tandir House",
+    "restaurant_ids": [
+      "rst_08"
+    ]
+  },
+  {
+    "query": "Noodle Bar",
+    "restaurant_ids": [
+      "rst_09"
+    ]
+  },
+  {
+    "query": "Kahvalti Duragi",
+    "restaurant_ids": [
+      "rst_10"
+    ]
+  },
+  {
+    "query": "Breakfast Stop",
+    "restaurant_ids": [
+      "rst_10"
+    ]
+  },
+  {
+    "query": "Napoli Firin",
+    "restaurant_ids": [
+      "rst_11"
+    ]
+  },
+  {
+    "query": "Napoli Bakery",
+    "restaurant_ids": [
+      "rst_11"
+    ]
+  }
+]
